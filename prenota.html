@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211914">
+  <meta name="description" content="Simulazione dimostrativa del modulo prenotazioni Bella Tavola.">
+  <title>Prenota | Bella Tavola</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="logo">Bella Tavola<span>.</span></a>
+    <nav aria-label="Navigazione principale">
+      <a href="index.html" >Home</a>
+      <a href="ristorante.html" >Il Ristorante</a>
+      <a href="menu.html" >Menu</a>
+      <a href="gallery.html" >Gallery</a>
+      <a href="contatti.html" >Contatti</a>
+      <a href="prenota.html" class="nav-booking" aria-current="page">Prenota</a>
+    </nav>
+  </header>
+  <main>
+
+    <section class="prenotazione" id="prenotazione">
+      <div class="booking-intro reveal"><span class="eyebrow">IL TUO PROSSIMO MOMENTO SPECIALE</span><h1>La tua tavola<br><em>ti aspetta.</em></h1><p>Compila il modulo per provare l'esperienza di prenotazione. È una simulazione: i dati non vengono inviati né salvati.</p></div>
+      <form id="bookingForm" class="booking-form reveal" novalidate>
+        <div class="form-group"><label for="name">Nome e cognome</label><input type="text" id="name" name="name" autocomplete="name" required maxlength="100"></div>
+        <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required maxlength="150"></div>
+        <div class="form-group"><label for="people">Numero di persone</label><input type="number" id="people" name="people" min="1" max="10" required></div>
+        <div class="form-group"><label for="date">Data</label><input type="date" id="date" name="date" required></div>
+        <div class="form-group"><label for="time">Orario</label><input type="time" id="time" name="time" required></div>
+        <button type="submit" class="submit-button">Simula richiesta →</button><p id="message" aria-live="polite"></p>
+        <p class="form-disclaimer">Demo portfolio: non inserire dati personali reali. Nessuna prenotazione viene trasmessa. <a href="privacy.html">Leggi le note</a>.</p>
+      </form>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <a href="index.html" class="footer-logo">Bella Tavola.</a>
+    <p>© 2026 Bella Tavola · Progetto dimostrativo di portfolio, non un'attività commerciale reale.</p>
+    <p class="footer-links"><a href="privacy.html">Privacy e note sul progetto</a></p>
+  </footer>
+  <a href="prenota.html" class="floating-booking" id="floatingBooking">Prenota un tavolo <span aria-hidden="true">↗</span></a>
+</body>
+</html>
